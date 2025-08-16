@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мы выросли и решили пожениться — 26.09.2025</title>
+  <meta name="description" content="Свадебное приглашение. Торжественная регистрация — 26 сентября 2025, г. Сестрорецк. Банкет — зал «Амулет»."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f3f8ff; --bg2:#e6f1ff; --ink:#1b2a41; --muted:#5d6b82;
+      --accent:#a7c7ff; --accent-2:#cfe2ff; --card:#ffffff;
+      --shadow:0 10px 30px rgba(16,37,66,.08); --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--ink)}
+    body{font-family:Inter, system-ui,-apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.6}
+    a{color:inherit}
+    .shell{max-width:2000px;margin:0 auto;padding:28px 20px 80px}
+
+    header{
+      position:relative;border-radius:clamp(16px,2vw,24px);
+      background:
+        radial-gradient(1200px 400px at 10% -10%, rgba(167,199,255,.35), transparent 60%),
+        radial-gradient(900px 300px at 100% 0%, rgba(207,226,255,.35), transparent 60%),
+        linear-gradient(180deg, rgba(255,255,255,.85), rgba(255,255,255,.65));
+      box-shadow:var(--shadow);overflow:hidden;
+      padding:clamp(36px, 8vw, 84px) clamp(20px,6vw,72px);
+      text-align:center; backdrop-filter:saturate(120%) blur(4px);
+    }
+    .tagline{
+      display:inline-block;font-size:14px;letter-spacing:.12em;text-transform:uppercase;
+      color:#4a6aa1;background:rgba(167,199,255,.25);border:1px solid rgba(167,199,255,.5);
+      border-radius:999px;padding:8px 14px;
+    }
+    h1{
+      font-family:"Cormorant Garamond", serif;font-weight:600;
+      font-size:clamp(34px, 6.8vw, 64px);line-height:1.15;margin:16px 0 10px;letter-spacing:.02em;
+    }
+    .subtitle{font-size:clamp(16px, 2.4vw, 20px);color:var(--muted);margin:0 0 24px}
+    .date-chip{
+      display:inline-flex;align-items:center;gap:10px;background:var(--card);
+      border:1px solid var(--accent-2);padding:10px 16px;border-radius:14px;box-shadow:var(--shadow);font-weight:600;
+    }
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;
+      text-decoration:none;font-weight:600;background:var(--ink);color:#fff;box-shadow:var(--shadow)
+    }
+    .btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--accent-2)}
+
+    .section{
+      margin-top:48px;background:var(--card);border:1px solid var(--accent-2);
+      border-radius:var(--radius);box-shadow:var(--shadow);
+      padding:clamp(20px,4vw,36px);
+    }
+    .section h2{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,4.4vw,40px);margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .grid{display:grid;gap:18px}
+    @media(min-width:860px){.grid{grid-template-columns:1.1fr .9fr}}
+    .card{background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid var(--accent-2);border-radius:14px;padding:18px 18px 16px}
+    .kv{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:start}
+    .kv .k{color:var(--muted)}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,#d9e7ff,transparent);margin:16px 0}
+    .countdown{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+    .timebox{min-width:82px;text-align:center;padding:10px 8px;background:#f7fbff;border:1px solid #e2eeff;border-radius:12px}
+    .timebox .n{font-weight:700;font-size:22px}
+    .note{font-size:14px;color:var(--muted);margin-top:8px}
+    footer{text-align:center;color:var(--muted);font-size:14px;margin:36px 0 0}
+    .spark{
+      position:absolute;inset:auto auto 14px 14px;width:8px;height:8px;border-radius:50%;
+      background:radial-gradient(circle at 30% 30%, #fff, #a7c7ff);
+      box-shadow:40px -6px 0 0 rgba(167,199,255,.6),90px 12px 0 0 rgba(207,226,255,.7),
+                 140px -10px 0 0 rgba(167,199,255,.5),180px 4px 0 0 rgba(207,226,255,.6),
+                 210px -14px 0 0 rgba(167,199,255,.5);opacity:.6;
+    }
+
+    /* ==== Тогда и Теперь ==== */
+    .timeline .cards{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin:24px 0}
+    .timeline .card{
+      flex:1 1 700px;max-width:760px;background:var(--card);border:1px solid var(--accent-2);
+      border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;text-align:center;
+    }
+    .timeline .label{
+      display:inline-block;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;margin-bottom:16px;color:var(--ink);
+    }
+    .timeline .photos{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+    .timeline .photos img{width:clamp(120px,30vw,220px);border-radius:14px;border:4px solid var(--accent-2);box-shadow:var(--shadow);background:#fff}
+
+    /* ==== Анимации fade-in ==== */
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease, transform .7s ease}
+    .reveal.in{opacity:1;transform:translateY(0)}
+    .reveal.delay-1{transition-delay:.12s}
+    .reveal.delay-2{transition-delay:.24s}
+    @media (prefers-reduced-motion: reduce){
+      .reveal,.reveal.in{opacity:1;transform:none;transition:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <span class="tagline reveal in">Мы выросли и решили пожениться</span>
+      <h1 class="reveal in" style="transition-delay:.06s">Григорий + Лилия</h1>
+
+      <!-- Блок Тогда и Теперь -->
+      <section class="timeline reveal in delay-1">
+        <div class="cards">
+          <div class="card reveal delay-1">
+            <span class="label">Тогда</span>
+            <div class="photos">
+              <img src="IMG_6312.png" alt="Лилия в детстве">
+              <img src="IMG_6311.png" alt="Григорий в детстве">
+            </div>
+          </div>
+          <div class="card reveal delay-2">
+            <span class="label">Теперь</span>
+            <div class="photos">
+              <img src="IMG_6313.png" alt="Григорий и Лилия вместе">
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- конец блока -->
+
+      <p class="subtitle reveal delay-2">С радостью зовём вас разделить с нами этот день и самые тёплые моменты.</p>
+
+      <div class="date-chip reveal" aria-label="Дата регистрации">
+        <span>📅</span><span>26&nbsp;сентября&nbsp;2025</span>
+        <span>•</span><span>11:40 (МСК)</span>
+      </div>
+
+      <div class="cta-row reveal delay-1">
+        <a class="btn" id="add-to-calendar" href="#" download="wedding-26-09-2025.ics">Добавить в календарь</a>
+        <a class="btn alt" href="#details">Подробнее о локациях</a>
+      </div>
+
+      <div class="spark" aria-hidden="true"></div>
+      <div class="countdown reveal delay-2" id="countdown" role="timer" aria-live="polite"></div>
+      <div class="note reveal">Обратный отсчёт идёт до времени регистрации (МСК).</div>
+    </header>
+
+    <section id="details" class="section grid reveal" aria-labelledby="details-title">
+      <div>
+        <h2 id="details-title">Детали дня</h2>
+        <div class="card">
+          <div class="kv">
+            <div class="k">📍 Регистрация</div>
+            <div>г. Сестрорецк, площадь Свободы, д. 1<br><strong>Начало в 11:40</strong></div>
+            <div class="k">🔗 Карта</div>
+            <div>
+              <a target="_blank" rel="noopener" href="https://maps.google.com/?q=Сестрорецк, площадь Свободы, 1">Google&nbsp;Maps</a>
+              &nbsp;·&nbsp;
+              <a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Сестрорецк%2C%20площадь%20Свободы%2C%201">Яндекс&nbsp;Карты</a>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="kv">
+            <div class="k">🎉 Банкет</div>
+            <div>банкетный зал «Амулет»<br><em>Время будет сообщено позже</em></div>
+            <div class="k">🔗 Навигация</div>
+            <div>
+              <a target="_blank" rel="noopener" href="https://maps.google.com/?q=банкетный зал Амулет">Google&nbsp;Maps</a>
+              &nbsp;·&nbsp;
+              <a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=банкетный%20зал%20Амулет">Яндекс&nbsp;Карты</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <div class="kv">
+            <div class="k">📝 Статус</div>
+            <div>Все обновления (например, время банкета) появятся здесь.</div>
+            <div class="k">📨 RSVP</div>
+            <div>Напишите нам на <a href="mailto:example@mail.com?subject=RSVP%20на%20свадьбу%2026.09.2025">example@mail.com</a></div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin:6px 0 6px; font-family:'Cormorant Garamond',serif; font-size:24px;">Мини-расписание</h3>
+          <ul style="margin:8px 0 0 18px; padding:0">
+            <li><strong>11:20–11:35</strong> — сбор гостей у загса</li>
+            <li><strong>11:40–12:10</strong> — торжественная регистрация</li>
+            <li><strong>после регистрации</strong> — фото/видео и свободное время</li>
+            <li><strong>банкет</strong> — <em>время уточним дополнительно</em></li>
+          </ul>
+          <p class="note">При желании вы можете дополнить этот блок своими пунктами.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section reveal" style="margin-top:28px">
+      <h2>Немного о нас</h2>
+      <p class="muted">Мы выросли, прошли рядом много важных этапов и теперь со спокойной уверенностью говорим: «Пора». Будем счастливы видеть вас в день, когда наша история переходит на новый уровень.</p>
+    </section>
+
+    <footer>С любовью и нетерпением ждём встречи • 26.09.2025</footer>
+  </div>
+
+  <script>
+    // === Countdown to 26 Sep 2025 11:40 MSK (UTC+3) ===
+    (function(){
+      // 11:40 MSK == 08:40 UTC
+      const targetUTC = Date.UTC(2025, 8, 26, 8, 40, 0);
+      const el = document.getElementById('countdown');
+      function fmt(n){ return String(n).padStart(2,'0'); }
+      function render(){
+        const now = Date.now();
+        let diff = Math.max(0, targetUTC - now);
+        const d = Math.floor(diff / (24*3600e3)); diff -= d*24*3600e3;
+        const h = Math.floor(diff / 3600e3); diff -= h*3600e3;
+        const m = Math.floor(diff / 60e3); diff -= m*60e3;
+        const s = Math.floor(diff / 1e3);
+        el.innerHTML = [{label:'дней',n:d},{label:'часов',n:h},{label:'минут',n:m},{label:'секунд',n:s}]
+          .map(x=>`<div class="timebox" aria-label="${x.label}">
+                      <div class="n">${fmt(x.n)}</div>
+                      <div class="l muted">${x.label}</div>
+                    </div>`).join('');
+      }
+      render(); setInterval(render, 1000);
+    })();
+
+    // === .ics calendar file ===
+    (function(){
+      const btn = document.getElementById('add-to-calendar');
+      const title = 'Свадьба — торжественная регистрация';
+      const location = 'г. Сестрорецк, площадь Свободы, д. 1';
+      const desc = 'Торжественная регистрация в 11:40 (МСК). Банкет: зал «Амулет», время будет сообщено позже.';
+      const dtStart = '20250926T084000Z', dtEnd = '20250926T094000Z';
+      const ics =
+`BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invite//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:${crypto.randomUUID()}@wedding
+DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z')}
+DTSTART:${dtStart}
+DTEND:${dtEnd}
+SUMMARY:${title}
+LOCATION:${location}
+DESCRIPTION:${desc}
+END:VEVENT
+END:VCALENDAR`;
+      const blob = new Blob([ics], {type:'text/calendar;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      btn.href = url;
+      btn.addEventListener('click',()=>setTimeout(()=>URL.revokeObjectURL(url),30000),{once:true});
+    })();
+
+    // === Fade-in при прокрутке ===
+    (function(){
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const els = Array.from(document.querySelectorAll('.reveal'));
+      // элементы .in показываем сразу (шапка)
+      els.filter(e=>e.classList.contains('in')).forEach(e=>e.classList.add('in'));
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      },{threshold:0.12});
+      els.filter(e=>!e.classList.contains('in')).forEach(el=>io.observe(el));
+    })();
+  </script>
+</body>
+</html>
